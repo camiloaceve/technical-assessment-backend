@@ -48,6 +48,20 @@ API para gestión de usuarios con dirección, país, departamento y municipio.
 - `PUT /api/users/{id}` - Actualizar usuario
 - `DELETE /api/users/{id}` - Eliminar usuario
 
+## Resumen de la Implementación
+
+Esta solución implementa completamente los requerimientos:
+
+1. **Base de datos PostgreSQL**: Diseño relacional con tablas paramétricas (país, departamento, municipio) y usuarios.
+2. **Stored Procedures**: Todas las operaciones CRUD implementadas mediante stored procedures.
+3. **API C#**: Endpoints RESTful para gestión de usuarios.
+4. **Validaciones**: Usando FluentValidation para validar datos de entrada.
+5. **Patrones de diseño**: Repository, CQRS, Mediator, DTO, Dependency Injection.
+6. **Entity Framework**: Para migraciones y configuración de modelos.
+7. **Buenas prácticas**: Separación en capas, inyección de dependencias, manejo de errores.
+
+La solución es escalable, mantenible y sigue las mejores prácticas de desarrollo backend senior.
+
 ## Ejemplo de Uso
 
 ```bash
@@ -62,18 +76,3 @@ curl -X POST https://localhost:5001/api/users \
     "departmentId": 1,
     "municipalityId": 1
   }'
-
-
-## Resumen de la Implementación
-
-Esta solución implementa completamente los requerimientos:
-
-1. **Base de datos PostgreSQL**: Diseño relacional con tablas paramétricas (país, departamento, municipio) y usuarios.
-2. **Stored Procedures**: Todas las operaciones CRUD implementadas mediante stored procedures.
-3. **API C#**: Endpoints RESTful para gestión de usuarios.
-4. **Validaciones**: Usando FluentValidation para validar datos de entrada.
-5. **Patrones de diseño**: Repository, CQRS, Mediator, DTO, Dependency Injection.
-6. **Entity Framework**: Para migraciones y configuración de modelos.
-7. **Buenas prácticas**: Separación en capas, inyección de dependencias, manejo de errores.
-
-La solución es escalable, mantenible y sigue las mejores prácticas de desarrollo backend senior.
