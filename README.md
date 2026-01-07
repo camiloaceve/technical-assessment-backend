@@ -60,7 +60,6 @@ Esta solución implementa completamente los requerimientos:
 6. **Entity Framework**: Para migraciones y configuración de modelos.
 7. **Buenas prácticas**: Separación en capas, inyección de dependencias, manejo de errores.
 
-La solución es escalable, mantenible y sigue las mejores prácticas de desarrollo backend senior.
 
 ## Ejemplo de Uso
 
